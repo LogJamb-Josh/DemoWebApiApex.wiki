@@ -1,4 +1,5 @@
 Welcome to the DemoWebApiApex wiki!
-```Mermaid
+
+```mermaid
 flowchart LR
 A[Apple] -> B[Banana]
